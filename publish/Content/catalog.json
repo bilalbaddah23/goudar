@@ -1,0 +1,50 @@
+{
+  "brand": "Goudar",
+  "products": [
+    {
+      "title": "Chocolate Red Velvet Cake (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/chocolate-red-velvet-cake-pcs-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Red-Velvet-Cake-Box-Goudar-scaled.jpeg",
+      "price": "70.00",
+      "file": "chocolate-red-velvet-cake-pcs-goudar.jpeg"
+    },
+    {
+      "title": "Chocolate Heart Double Side with bonbons (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Heart-Double-Side-with-bonbons-Box-Goudar1-scaled.jpeg",
+      "price": "28.00",
+      "file": "artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar.jpeg"
+    },
+    {
+      "title": "Chocolate Heart and Pcs (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/artisanal-big-heart-love-word-and-lips-box-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Heart-and-Pcs-Box-Goudar1-scaled.jpeg",
+      "price": "20.00",
+      "file": "artisanal-big-heart-love-word-and-lips-box-goudar.jpeg"
+    },
+    {
+      "title": "Chocolate Artisanal Heart Shape 16pcs (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-16-pieces-box-box-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Heart-Shape-16pcs-Box-Goudar-scaled.jpeg",
+      "price": "33.50",
+      "file": "artisanal-heart-shape-chocolate-16-pieces-box-box-goudar.jpeg"
+    },
+    {
+      "title": "Chocolate Artisanal Heart Shape 9pcs (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-9-pieces-box-box-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Heart-Shape-9pcs-Box-Goudar-scaled.jpeg",
+      "price": "25.50",
+      "file": "artisanal-heart-shape-chocolate-9-pieces-box-box-goudar.jpeg"
+    },
+    {
+      "title": "Chocolate Artisanal Bonbon 8pcs (Box) \u2013 Goudar",
+      "url": "https://madebynaturelb.com/shop/artisanal-bonbon-white-box-box-goudar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Bonbon-8pcs-Box-Goudar2-scaled.jpeg",
+      "price": "28.00",
+      "file": "artisanal-bonbon-white-box-box-goudar.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=goudar"
+}
