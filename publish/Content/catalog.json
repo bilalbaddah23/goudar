@@ -1,50 +1,122 @@
 {
   "brand": "Goudar",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/goudarchocolate/",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=goudar",
+  "category": "Chocolate gifts",
+  "tagline": "A box to share",
+  "intro": "Choose a chocolate heart or compare boxes of bonbons for a birthday, a thank you or an evening together.",
+  "about": "Goudar makes artisanal chocolate: heart boxes, bonbons and a red velvet chocolate cake. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/chocolate-red-velvet-cake-pcs-goudar.jpeg",
+  "story": "/images/artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Chocolate Red Velvet Cake (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/chocolate-red-velvet-cake-pcs-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Red-Velvet-Cake-Box-Goudar-scaled.jpeg",
-      "price": "70.00",
-      "file": "chocolate-red-velvet-cake-pcs-goudar.jpeg"
+      "id": "chocolate-red-velvet-cake-box",
+      "name": "Chocolate Red Velvet Cake (Box)",
+      "collection": "Cakes",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Red Velvet Cake (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 70.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/chocolate-red-velvet-cake-pcs-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/chocolate-red-velvet-cake-pcs-goudar/"
     },
     {
-      "title": "Chocolate Heart Double Side with bonbons (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Heart-Double-Side-with-bonbons-Box-Goudar1-scaled.jpeg",
-      "price": "28.00",
-      "file": "artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar.jpeg"
+      "id": "chocolate-heart-double-side-with-bonbons-box",
+      "name": "Chocolate Heart Double Side with bonbons (Box)",
+      "collection": "Chocolate hearts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Heart Double Side with bonbons (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 28.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/artisanal-heart-double-side-filled-with-chocolate-bonbons-box-goudar/"
     },
     {
-      "title": "Chocolate Heart and Pcs (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/artisanal-big-heart-love-word-and-lips-box-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Heart-and-Pcs-Box-Goudar1-scaled.jpeg",
-      "price": "20.00",
-      "file": "artisanal-big-heart-love-word-and-lips-box-goudar.jpeg"
+      "id": "chocolate-heart-and-pcs-box",
+      "name": "Chocolate Heart and Pcs (Box)",
+      "collection": "Chocolate hearts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Heart and Pcs (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 20.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/artisanal-big-heart-love-word-and-lips-box-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/artisanal-big-heart-love-word-and-lips-box-goudar/"
     },
     {
-      "title": "Chocolate Artisanal Heart Shape 16pcs (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-16-pieces-box-box-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Heart-Shape-16pcs-Box-Goudar-scaled.jpeg",
-      "price": "33.50",
-      "file": "artisanal-heart-shape-chocolate-16-pieces-box-box-goudar.jpeg"
+      "id": "chocolate-artisanal-heart-shape-16pcs-box",
+      "name": "Chocolate Artisanal Heart Shape 16pcs (Box)",
+      "collection": "Chocolate hearts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Artisanal Heart Shape 16pcs (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 33.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/artisanal-heart-shape-chocolate-16-pieces-box-box-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-16-pieces-box-box-goudar/"
     },
     {
-      "title": "Chocolate Artisanal Heart Shape 9pcs (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-9-pieces-box-box-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Heart-Shape-9pcs-Box-Goudar-scaled.jpeg",
-      "price": "25.50",
-      "file": "artisanal-heart-shape-chocolate-9-pieces-box-box-goudar.jpeg"
+      "id": "chocolate-artisanal-heart-shape-9pcs-box",
+      "name": "Chocolate Artisanal Heart Shape 9pcs (Box)",
+      "collection": "Chocolate hearts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Artisanal Heart Shape 9pcs (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 25.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/artisanal-heart-shape-chocolate-9-pieces-box-box-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/artisanal-heart-shape-chocolate-9-pieces-box-box-goudar/"
     },
     {
-      "title": "Chocolate Artisanal Bonbon 8pcs (Box) \u2013 Goudar",
-      "url": "https://madebynaturelb.com/shop/artisanal-bonbon-white-box-box-goudar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/01/Chocolate-Artisanal-Bonbon-8pcs-Box-Goudar2-scaled.jpeg",
-      "price": "28.00",
-      "file": "artisanal-bonbon-white-box-box-goudar.jpeg"
+      "id": "chocolate-artisanal-bonbon-8pcs-box",
+      "name": "Chocolate Artisanal Bonbon 8pcs (Box)",
+      "collection": "Bonbons",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Artisanal Bonbon 8pcs (Box), from Goudar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 28.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/artisanal-bonbon-white-box-box-goudar.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/artisanal-bonbon-white-box-box-goudar/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=goudar"
+  "services": [],
+  "branches": []
 }

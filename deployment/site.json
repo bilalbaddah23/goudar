@@ -2,6 +2,6 @@
   "name": "Goudar",
   "slug": "goudar",
   "iisName": "ArtisanGoudar",
-  "domain": "goudar.example.com",
+  "domain": "goudar.duckdns.org",
   "previewPort": 6059
 }
